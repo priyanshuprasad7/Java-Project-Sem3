@@ -1,18 +1,66 @@
-## Getting Started
+🚗 Parking Slot Allocation System
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+A simple Java GUI-based project using OOP, Collections, Multithreading, and SQLite JDBC, designed to score high marks in your Java practical / internal evaluation.
 
-## Folder Structure
+📌 Project Overview
 
-The workspace contains two folders by default, where:
+This project simulates a Parking Slot Allocation System where users can:
+Add vehicles
+Remove vehicles
+View parking status
+Auto-save data to a database
+Use a simple Swing-based GUI
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+It includes:
+OOP (Inheritance, Polymorphism, Interfaces)
+Collections & Generics
+Multithreading (Auto-save service)
+JDBC + SQLite database
+GUI using Swing
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+ 📁 Project Structure
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+Parking-Allotment/
+│
+├── README.md
+│
+├── .vscode/
+│   settings.json
+│
+├── lib/
+│   sqlite-jdbc-3.51.0.0.jar
+│
+├── src/
+│   com/
+│     parking/
+│       App.java
+│
+│       db/
+│         DBConnection.java
+│         ParkingDAO.java
+│
+│       model/
+│         Vehicle.java
+│         TwoWheeler.java
+│         FourWheeler.java
+│         ParkingSlot.java
+│
+│       service/
+│         AutoSaveService.java
+│
+│       ui/
+│         ParkingUI.java
+│
+└── bin/
+    (generated after compilation)
 
-## Dependency Management
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+
+🛠 Technologies Used
+
+Java 8+
+Swing GUI
+OOP Concepts
+SQLite JDBC
+Collections & Generics
+Multithreading
